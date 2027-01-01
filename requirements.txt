@@ -1,0 +1,6 @@
+numpy
+pandas
+matplotlib
+tensorflow
+xgboost>=2.0
+jupyter

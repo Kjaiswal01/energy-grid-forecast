@@ -1,0 +1,18 @@
+# Raw input data and model artifacts
+data/
+archive.zip
+*.zip
+*.keras
+*.h5
+*.pkl
+*.joblib
+# Local environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
+# Generated outputs from notebook
+model_results.csv
+next_24_hours.csv
+!results/model_results.csv
